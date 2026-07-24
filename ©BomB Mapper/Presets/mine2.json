@@ -1,0 +1,64 @@
+{
+    "mapeamentos": {
+        "('axis', 1, -1)": [
+            "w",
+            "Eixo Anal\u00f3gico 1 (-)"
+        ],
+        "('axis', 1, 1)": [
+            "s",
+            "Eixo Anal\u00f3gico 1 (+)"
+        ],
+        "('axis', 0, -1)": [
+            "a",
+            "Eixo Anal\u00f3gico 0 (-)"
+        ],
+        "('axis', 0, 1)": [
+            "d",
+            "Eixo Anal\u00f3gico 0 (+)"
+        ],
+        "('btn', 9)": [
+            "esc",
+            "Bot\u00e3o 9"
+        ],
+        "('btn', 10)": [
+            "shift",
+            "Bot\u00e3o 10"
+        ],
+        "('btn', 11)": [
+            "ctrl",
+            "Bot\u00e3o 11"
+        ],
+        "('hat', 0, 'y', 1)": [
+            "e",
+            "D-Pad 0 Y:1"
+        ],
+        "('btn', 6)": [
+            "left_click",
+            "Bot\u00e3o 6"
+        ],
+        "('btn', 7)": [
+            "right_click",
+            "Bot\u00e3o 7"
+        ],
+        "('btn', 2)": [
+            "space",
+            "Bot\u00e3o 2"
+        ],
+        "('btn', 4)": [
+            "scroll_up",
+            "Bot\u00e3o 4"
+        ],
+        "('btn', 5)": [
+            "scroll_down",
+            "Bot\u00e3o 5"
+        ],
+        "('hat', 0, 'x', -1)": [
+            "q",
+            "D-Pad 0 X:-1"
+        ]
+    },
+    "eixos_camera": {
+        "x": 3,
+        "y": 2
+    }
+}

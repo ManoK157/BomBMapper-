@@ -1,0 +1,33 @@
+🇧🇷Passo a passo para executar perfeitamente o BomB mapper©:
+
+Primeiro Passo; Abra o Arquivo e execute o installer.bat como administrador, Após instalar as dependências feche o terminal e siga para o passo dois.
+
+Segundo Passo; Abra o Mapper.bat e usufrua do Aplicativo.
+
+Observações: Pode Ocorrer de caso o seu Gamepad Desconecte o Mouse ira correr Infinitamente para cima, caso aconteça apenas vá ao aplicativo do mapper e feche-o com o atalho de alt+f4.
+
+🇺🇸Step by step to perfectly run the BomB mapper©:
+
+First Step: Open the file and run installer.bat as administrator. After installing the dependencies, close the terminal and move on to step two.
+
+Second Step: Open Mapper.bat and enjoy the application.
+
+Notes: If your gamepad disconnects, the mouse might move infinitely upwards. If that happens, just go to the mapper app and close it using the Alt+F4 shortcut.
+
+
+🇪🇸Paso a paso para ejecutar perfectamente el BomB mapper©:
+
+Primer Paso: Abre el archivo y ejecuta installer.bat como administrador. Después de instalar las dependencias, cierra la terminal y sigue al segundo paso.
+
+Segundo Paso: Abre Mapper.bat y disfruta de la aplicación.
+
+Observaciones: Puede ocurrir que si tu gamepad se desconecta, el ratón se mueva infinitamente hacia arriba. Si eso pasa, simplemente ve a la aplicación del mapper y ciérrala con el atajo Alt+F4.
+
+🇸🇦
+خطوة بخطوة لتشغيل BomB mapper© بشكل مثالي:
+
+الخطوة الأولى: افتح الملف وقم بتشغيل installer.bat كمسؤول. بعد تثبيت الاعتمادات، أغلق الطرفية وتوجه للخطوة الثانية.
+
+الخطوة الثانية: افتح Mapper.bat واستمتع بالتطبيق.
+
+ملاحظات: قد يحدث أنه إذا انقطع جهاز اللعب الخاص بك، سيتحرك الفأر بلا توقف إلى الأعلى، إذا حصل ذلك فقط اذهب إلى تطبيق المابر وأغلقه باستخدام الاختصار Alt+F4.
